@@ -1,0 +1,25 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies & Build Artifacts
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+
+# Secrets & Local Env
+.env
+.env.local
+*.pem
+*.key
+
+# Large Raw ML Model Weights (store in Google Drive / GitHub Releases)
+open-source-ml/weights/*.tflite
+open-source-ml/weights/*.onnx
+open-source-ml/weights/*.task
+open-source-ml/weights/*.bin
