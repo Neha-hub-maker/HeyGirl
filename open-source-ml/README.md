@@ -14,4 +14,4 @@ All computer vision and natural-language privacy filtering in **HeyGirl (Vera)**
 | Garment category & fusion tagging | **ONNX Runtime + MobileNetV3 / Fashion-CLIP (quantized)** | MIT / Apache 2.0 | CoreML / NNAPI hardware acceleration |
 | On-device Tier-0 PII/NDA redaction | **Lightweight NER / Regex + Tiny Local Classifier** | Apache 2.0 | Runs before any text leaves device |
 
-> **Storage Policy:** Lightweight scripts, manifests, and quantization configs live in this GitHub folder; large raw `.onnx` / `.tflite` weights and high-resolution editorial design packs are stored in the linked Google Drive project folder (excluded via `.gitignore`).
+> **Storage Policy:** Lightweight scripts, manifests, and quantization configs live in this GitHub folder; large raw `.onnx` / `.tflite` weights and high-resolution editorial design packs live in Google Drive: **[HeyGirl — Assets & Open-Source ML](https://drive.google.com/drive/folders/1BBc415fdYql1SwH6OQBe1Te7n4ArgZ1P)** (excluded from Git via `.gitignore`).
